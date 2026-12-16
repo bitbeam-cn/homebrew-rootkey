@@ -1,6 +1,6 @@
 cask "rootkey-cli" do
-  version "1.12.12"
-  sha256 "241d3bb70902046249446b978dfcb3dc2c989693a9b8a074a545215fbe040382"
+  version "1.12.13"
+  sha256 "040bce8eec9a46cabb8c381f533ea37647c735a9cbc03ab46c00c87d1b686e3a"
 
   url "https://rootkey.bitbeam.cn/downloads/rootkey-cli-#{version}-macos-arm64.tar.gz"
   name "RootKey CLI"
